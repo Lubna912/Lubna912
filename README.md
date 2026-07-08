@@ -1,7 +1,7 @@
 
 # Hi, I'm Lubna 👋
 
-I'm interested in cybersecurity and enjoy building hands-on projects that help me understand how systems, networks, and security tools work in real scenarios.
+I'm interested in cybersecurity and enjoy learning through hands-on projects, technical experiments, and security-focused documentation.
 
 ## 🔐 Areas of Interest
 - Network Security
@@ -18,27 +18,22 @@ I'm interested in cybersecurity and enjoy building hands-on projects that help m
 - Arduino
 - Python Basics
 - Network Analysis
-- Security Documentation
+- Technical Documentation
 
-## 📌 What I'm Working On
-- Building small cybersecurity projects
-- Practicing network traffic analysis
-- Exploring digital forensic investigations
-- Improving my technical documentation on GitHub
-- Learning how security tools are used in real-world cases
+## 📂 What I Share Here
+This GitHub profile is where I document my cybersecurity projects, labs, experiments, and learning progress.
 
-## 🧩 Featured Projects
-- **Home Network Security Assessment**  
-  A hands-on project focused on reviewing router settings, testing connectivity, and analyzing network traffic using Wireshark.
+My repositories may include:
+- Security analysis projects
+- Network and traffic analysis labs
+- Digital forensics investigations
+- Hardware-based security projects
+- Coursework-related technical projects
+- Notes, reports, and practical documentation
 
-- **Digital Forensics Autopsy Investigation**  
-  A digital forensics project using Autopsy to examine evidence, extract artifacts, and document investigation findings.
-
-- **Arduino Laser Security System**  
-  An Arduino-based security system using a light sensor, arm/disarm functionality, calibration, LEDs, and buzzer alerts.
-
-## 🌱 Currently Learning
-- Deeper network security concepts
-- Digital forensic analysis techniques
+## 🌱 Currently Exploring
+- How security tools work in real scenarios
+- Network traffic analysis
+- Digital forensic investigation workflows
 - Malware behavior basics
 - Writing clearer technical reports

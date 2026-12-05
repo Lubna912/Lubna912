@@ -14,12 +14,13 @@ I'm interested in cybersecurity and enjoy learning through hands-on projects, te
 ---
 
 ## 🔐 Areas of Interest
-- **Network Security**
-- **Digital Forensics**
-- **Malware Analysis**
-- **Incident Response**
-- **Security Assessment**
-- **AI in Cybersecurity**
+
+| ◈ | ◈ |
+| :--- | :--- |
+| 🛡️ **Network Security** | 🔎 **Digital Forensics** |
+| 🧬 **Malware Analysis** | 🚨 **Incident Response** |
+| 🔐 **Security Assessment** | 🤖 **AI in Cybersecurity** |
+
 
 ---
 
@@ -27,13 +28,13 @@ I'm interested in cybersecurity and enjoy learning through hands-on projects, te
 
 <div align="center">
 
-<img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-7954a1?style=for-the-badge&logo=kalilinux&logoColor=white">
-<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-7954a1?style=for-the-badge&logo=wireshark&logoColor=white">
-<img alt="Autopsy" src="https://img.shields.io/badge/Autopsy-7954a1?style=for-the-badge">
-<img alt="Arduino" src="https://img.shields.io/badge/Arduino-7954a1?style=for-the-badge&logo=arduino&logoColor=white">
-<img alt="Python Basics" src="https://img.shields.io/badge/Python%20Basics-7954a1?style=for-the-badge&logo=python&logoColor=white">
-<img alt="Network Analysis" src="https://img.shields.io/badge/Network%20Analysis-7954a1?style=for-the-badge">
-<img alt="Technical Documentation" src="https://img.shields.io/badge/Technical%20Documentation-7954a1?style=for-the-badge">
+<img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-6650a4?style=for-the-badge&logo=kalilinux&logoColor=white">
+<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-a45b92?style=for-the-badge&logo=wireshark&logoColor=white">
+<img alt="Autopsy" src="https://img.shields.io/badge/Autopsy-775ba6?style=for-the-badge">
+<img alt="Arduino" src="https://img.shields.io/badge/Arduino-a45b92?style=for-the-badge&logo=arduino&logoColor=white">
+<img alt="Python Basics" src="https://img.shields.io/badge/Python%20Basics-6650a4?style=for-the-badge&logo=python&logoColor=white">
+<img alt="Network Analysis" src="https://img.shields.io/badge/Network%20Analysis-a45b92?style=for-the-badge">
+<img alt="Technical Documentation" src="https://img.shields.io/badge/Technical%20Documentation-775ba6?style=for-the-badge">
 
 </div>
 
@@ -54,8 +55,18 @@ My repositories may include:
 ---
 
 ## 🌱 Currently Exploring
-- **How security tools work in real scenarios**
-- **Network traffic analysis**
-- **Digital forensic investigation workflows**
-- **Malware behavior basics**
-- **Writing clearer technical reports**
+
+- `↳` **How security tools work in real scenarios**
+- `↳` **Network traffic analysis**
+- `↳` **Digital forensic investigation workflows**
+- `↳` **Malware behavior basics**
+- `↳` **Writing clearer technical reports**
+
+
+---
+
+<div align="center">
+
+`✧ ──── ♡ ──── ✧`
+
+</div>

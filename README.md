@@ -3,7 +3,7 @@
 
 # Hi, I'm Lubna 👋
 
-![Decorative cybersecurity banner](https://capsule-render.vercel.app/api?type=waving&color=0:21152e,50:7954a1,100:e7b5d8&height=100&section=header)
+![Decorative cybersecurity banner](assets/cyber-banner.svg)
 
 `♡  [ cyber ]  ⌘  [ security ]  ♡`
 
@@ -24,13 +24,19 @@ I'm interested in cybersecurity and enjoy learning through hands-on projects, te
 ---
 
 ## 🛠️ Tools & Technologies
-- **Kali Linux**
-- **Wireshark**
-- **Autopsy**
-- **Arduino**
-- **Python Basics**
-- **Network Analysis**
-- **Technical Documentation**
+
+<div align="center">
+
+<img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-7954a1?style=for-the-badge&logo=kalilinux&logoColor=white">
+<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-7954a1?style=for-the-badge&logo=wireshark&logoColor=white">
+<img alt="Autopsy" src="https://img.shields.io/badge/Autopsy-7954a1?style=for-the-badge">
+<img alt="Arduino" src="https://img.shields.io/badge/Arduino-7954a1?style=for-the-badge&logo=arduino&logoColor=white">
+<img alt="Python Basics" src="https://img.shields.io/badge/Python%20Basics-7954a1?style=for-the-badge&logo=python&logoColor=white">
+<img alt="Network Analysis" src="https://img.shields.io/badge/Network%20Analysis-7954a1?style=for-the-badge">
+<img alt="Technical Documentation" src="https://img.shields.io/badge/Technical%20Documentation-7954a1?style=for-the-badge">
+
+</div>
+
 
 ---
 

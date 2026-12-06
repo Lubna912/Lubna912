@@ -41,6 +41,14 @@ I'm interested in cybersecurity and enjoy learning through hands-on projects, te
 
 ---
 
+## 🐍 Contribution Snake
+
+![Decorative animated snake](assets/snake.svg)
+
+*Decorative animation, not live contribution statistics.*
+
+---
+
 ## 📂 What I Share Here
 This GitHub profile is where I document my cybersecurity projects, labs, experiments, and learning progress.
 
